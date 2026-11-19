@@ -1,5 +1,6 @@
 ﻿#include <iostream>
 #include <windows.h>
+using namespace std;
 
 int main()
 {
@@ -9,19 +10,19 @@ int main()
     b = (BYTE*)VirtualAlloc(NULL, size, MEM_COMMIT, PAGE_READWRITE);
 
     if (!a) {
-        std::cout << "Virtual allocation failed" << std::endl;
+        cout << "Virtual allocation failed" << endl;
         return GetLastError();
     }
     if (!b) {
-        std::cout << "Virtual allocation failed" << std::endl;
+        cout << "Virtual allocation failed" << endl;
         return GetLastError();
     }
 
     FillMemory(a, size, 'T');
     CopyMemory(b, a, size);
-    std::cout << "b[100] = " << b[100] << std::endl;
+    cout << "b[100] = " << b[100] << endl;
     if (!VirtualFree(a, 0, MEM_RELEASE)) {
-        std::cout << "Memory release failed" << std::endl;
+        cout << "Memory release failed" << endl;
         return GetLastError();
     }
     return 0;

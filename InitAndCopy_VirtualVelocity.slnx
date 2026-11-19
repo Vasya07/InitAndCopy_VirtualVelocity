@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="InitAndCopy_VirtualVelocity/InitAndCopy_VirtualVelocity.vcxproj" />
+  <Project Path="InitAndCopy_VirtualVelocity/InitAndCopy_VirtualVelocity.vcxproj" Id="b7129750-ce1b-48b4-afeb-7117e018c09d" />
 </Solution>
